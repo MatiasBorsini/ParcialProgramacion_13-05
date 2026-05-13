@@ -42,4 +42,4 @@ Este proyecto es una aplicación **CRUD** completa (Create, Read, Update, Delete
 - `getAll.js`, `getById.js`, `post.js`, `put.js`, `delete.js`: Lógica de peticiones Fetch para cada operación.
 
 ## 👨‍💻 Autor
-- **Matías Borsini** - *Desarrollo Integral* - [Tu GitHub](https://github.com/MatiasBorsini)
+- **Matías Borsini** - *Parcial Programacion* - [Tu GitHub](https://github.com/MatiasBorsini/ParcialProgramacion_13-05)
